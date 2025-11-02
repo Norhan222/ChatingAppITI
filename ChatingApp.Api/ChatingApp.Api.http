@@ -1,0 +1,6 @@
+@ChatingApp.Api_HostAddress = http://localhost:5277
+
+GET {{ChatingApp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
